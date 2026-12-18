@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Standalone preview page for optimized portfolio demo videos.">
+  <title>Video Showcase QA</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #080807;
+      color: #efe8d8;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; padding: 48px 24px; }
+    main { width: min(1120px, 100%); margin: 0 auto; }
+    h1 { margin: 0 0 8px; color: #ebd28f; font: 400 clamp(2rem, 5vw, 3.2rem)/1.1 Georgia, serif; }
+    .intro { margin: 0 0 28px; color: #a39a87; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 20px; }
+    .card { min-width: 0; overflow: hidden; border: 1px solid rgba(201, 162, 75, .28); border-radius: 14px; background: #12100c; }
+    .card h2 { margin: 0; padding: 16px 18px 12px; color: #ebd28f; font-size: 1.1rem; font-weight: 600; }
+    .filename { display: block; margin-top: 4px; color: #a39a87; font-size: .82rem; font-weight: 400; overflow-wrap: anywhere; }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #050505; object-fit: contain; }
+    @media (max-width: 520px) { body { padding: 32px 16px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Video Showcase QA</h1>
+    <p class="intro">Optimized, muted, looping previews for local playback testing.</p>
+    <div class="grid">
+      <article class="card">
+        <h2>Tahu Reverse Demo <span class="filename">tahu-reverse-demo.webm / .mp4</span></h2>
+        <video autoplay loop muted playsinline controls preload="metadata" poster="./public/videos/posters/tahu-reverse-demo.webp">
+          <source src="./public/videos/tahu-reverse-demo.webm" type="video/webm">
+          <source src="./public/videos/tahu-reverse-demo.mp4" type="video/mp4">
+        </video>
+      </article>
+      <article class="card">
+        <h2>AI Switchboard Demo <span class="filename">ai-switchboard-demo.webm / .mp4</span></h2>
+        <video autoplay loop muted playsinline controls preload="metadata" poster="./public/videos/posters/ai-switchboard-demo.webp">
+          <source src="./public/videos/ai-switchboard-demo.webm" type="video/webm">
+          <source src="./public/videos/ai-switchboard-demo.mp4" type="video/mp4">
+        </video>
+      </article>
+      <article class="card">
+        <h2>Masquerade Demo <span class="filename">masquerade-demo.webm / .mp4</span></h2>
+        <video autoplay loop muted playsinline controls preload="metadata" poster="./public/videos/posters/masquerade-demo.webp">
+          <source src="./public/videos/masquerade-demo.webm" type="video/webm">
+          <source src="./public/videos/masquerade-demo.mp4" type="video/mp4">
+        </video>
+      </article>
+      <article class="card">
+        <h2>Jejak Api Demo <span class="filename">jejak-api-demo.webm / .mp4</span></h2>
+        <video autoplay loop muted playsinline controls preload="metadata" width="100%">
+          <source src="./video-showcase/assets/jejak-api-demo.webm" type="video/webm">
+          <source src="./video-showcase/assets/jejak-api-demo.mp4" type="video/mp4">
+        </video>
+      </article>
+      <article class="card">
+        <h2>Obsidian Requiem Demo <span class="filename">obsidian-requiem-demo.webm / .mp4</span></h2>
+        <video autoplay loop muted playsinline controls preload="metadata" poster="./public/videos/posters/obsidian-requiem-demo.webp">
+          <source src="./public/videos/obsidian-requiem-demo.webm" type="video/webm">
+          <source src="./public/videos/obsidian-requiem-demo.mp4" type="video/mp4">
+        </video>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

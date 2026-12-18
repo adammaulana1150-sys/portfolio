@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17121a"/>
+      <stop offset=".55" stop-color="#090809"/>
+      <stop offset="1" stop-color="#2b210f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect x="24" y="24" width="1552" height="952" rx="28" fill="none" stroke="#C9A24B" stroke-opacity=".35" stroke-width="3"/>
+  <path d="M800 160l250 320-250 360-250-360z" fill="#080706" stroke="#C9A24B" stroke-width="8"/>
+  <path d="M800 160l250 320H550z" fill="#C9A24B" opacity=".12"/>
+  <path d="M800 840V480" stroke="#EBD28F" stroke-width="5" opacity=".5"/>
+  <circle cx="800" cy="480" r="75" fill="#0b0905" stroke="#EBD28F" stroke-width="4"/>
+  <text x="800" y="910" text-anchor="middle" fill="#EBD28F" font-family="Georgia,serif" font-size="92">Obsidian Requiem</text>
+</svg>

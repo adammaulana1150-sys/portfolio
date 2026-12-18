@@ -89,7 +89,7 @@ h2 small{display:block;font:400 .95rem var(--sans);letter-spacing:0;color:var(--
 
 /* Projects */
 .universal-card{position:relative;display:flex;flex-direction:column;gap:0;min-width:0;padding:24px}
-.universal-card--split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);align-items:start;gap:24px}
+.universal-card--split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);align-items:stretch;gap:24px}
 .universal-card--split .universal-card__media-grid{margin-bottom:0}
 .universal-card__stretched-link{position:absolute;inset:0;z-index:1;border-radius:18px}
 .universal-card.has-stretched-link .universal-card__media-grid,.universal-card.has-stretched-link .universal-card__body{pointer-events:none}
@@ -115,17 +115,56 @@ h2 small{display:block;font:400 .95rem var(--sans);letter-spacing:0;color:var(--
 .universal-card__metadata-item{display:flex;align-items:center;gap:7px}
 .universal-card__items{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 20px;margin:0;padding:0;list-style:none}
 .universal-card__items li{display:flex;align-items:center;gap:12px;padding:7px 0}
+.universal-card__highlights{display:grid;gap:7px;margin:0;padding:0;list-style:none;color:var(--muted);font-size:.9rem;line-height:1.45}
+.universal-card__highlights li{position:relative;padding-left:17px}
+.universal-card__highlights li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--gold2);box-shadow:0 0 10px rgba(235,210,143,.3)}
 .universal-card__technologies{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 20px;padding:0;list-style:none;color:var(--muted);font-size:.9rem}
 .universal-card__technologies li{display:flex;align-items:center;gap:7px}
 .universal-card__technologies .ic{font-size:1.05rem}
 .universal-card__actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;pointer-events:auto}
 .universal-card__actions a,.universal-card__actions span{position:relative;z-index:3}
+.project-action-notes{position:relative;z-index:3}
+.project-action-notes summary{list-style:none;cursor:pointer}
+.project-action-notes summary::-webkit-details-marker{display:none}
+.project-action-notes__content{position:absolute;right:0;bottom:calc(100% + 10px);z-index:4;width:min(280px,75vw);padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#100e0a;color:var(--muted);font-size:.86rem;line-height:1.5;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.project-action-notes[open] summary{color:var(--gold2)}
 .universal-card__actions .project-action[aria-disabled="true"]{cursor:default;border-style:dashed;opacity:.72}
 .universal-card:focus-within{outline:2px solid var(--gold2);outline-offset:4px}
-.sk .universal-card{padding:28px}
-.sk .universal-card__title{font-size:1.6rem;padding-bottom:12px;margin-bottom:8px;border-bottom:1px solid var(--line)}
-.sk .universal-card__items li{font-weight:500;font-size:.97rem;transition:transform .25s,color .25s}
-.sk .universal-card__items li:hover{transform:translateX(5px);color:var(--gold2)}
+.project-viewer .universal-card__media-frame{aspect-ratio:16 / 10}
+.project-viewer .universal-card__media-frame img,.project-viewer .universal-card__media-frame video{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.project-viewer .universal-card__media-frame:hover img,.project-viewer .universal-card__media-frame:hover video{transform:scale(1.025)}
+.project-viewer .universal-card__media-overlay{inset:14px auto auto 14px;padding:5px 10px;border:1px solid rgba(235,210,143,.35);border-radius:999px;background:rgba(6,6,6,.72);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;pointer-events:none}
+.project-viewer .universal-card__category{font-size:.75rem}
+.project-viewer .universal-card__title{font-size:clamp(2rem,3vw,2.7rem)}
+.project-viewer .universal-card__description{font-size:.94rem;line-height:1.55}
+.project-viewer .universal-card__metadata{margin:0 0 12px}
+.project-viewer .universal-card__divider{margin:14px 0}
+.project-viewer .universal-card__technologies{gap:7px;margin:0}
+.project-viewer .universal-card__technologies li{padding:4px 9px;border:1px solid rgba(201,162,75,.18);border-radius:999px;background:rgba(235,210,143,.035);font-size:.78rem;line-height:1.25}
+.project-viewer .universal-card__actions{margin-top:16px}
+.project-viewer .universal-card__actions .btn{padding:10px 18px;font-size:.88rem}
+.project-viewer .project-action-notes summary.btn{color:var(--muted);border-color:rgba(201,162,75,.16)}
+.project-viewer .project-action-notes summary.btn:hover{color:var(--gold2);border-color:var(--gold3)}
+.work-heading{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:28px}
+.work-heading h2{position:static;align-self:auto;margin:0;font-size:clamp(2.8rem,5vw,4.2rem)}
+.work-heading__eyebrow{margin-bottom:8px;color:var(--gold);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.work-heading__subtitle{max-width:28em;margin:0 0 6px;color:var(--muted);font-size:.98rem}
+#work>.wrap::before{margin-bottom:48px}
+.sk .universal-card{height:100%;min-width:0;padding:24px;border-color:rgba(201,162,75,.16);box-shadow:inset 0 1px 0 rgba(235,210,143,.16);transition:border-color .3s,transform .3s,box-shadow .3s}
+.sk .universal-card:hover{border-color:rgba(235,210,143,.48);box-shadow:inset 0 1px 0 rgba(235,210,143,.38),0 14px 34px rgba(0,0,0,.24);transform:translateY(-4px)}
+.sk .universal-card__category{width:max-content;margin:0 0 10px;padding:3px 9px;border:1px solid rgba(201,162,75,.2);border-radius:999px;color:var(--gold2);font-size:.68rem;letter-spacing:.1em}
+.sk .universal-card__title{font-size:1.35rem;line-height:1.15;padding:0 0 12px;margin:0 0 10px;border-bottom:1px solid var(--line)}
+.sk .universal-card__subtitle{min-height:2.5em;margin:0 0 14px;color:var(--muted);font:400 .86rem/1.45 var(--sans)}
+.sk .universal-card__items{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.sk .universal-card__items li{flex:0 0 auto;min-width:0;min-height:38px;gap:8px;padding:7px 9px;border:1px solid rgba(201,162,75,.12);border-radius:9px;background:rgba(235,210,143,.025);color:#e4ddcf;font-size:.82rem;line-height:1.25;white-space:nowrap;transition:border-color .25s,background .25s,color .25s}
+.sk .universal-card__items li:hover{border-color:rgba(235,210,143,.42);background:rgba(201,162,75,.08);color:var(--gold2)}
+.sk .universal-card__items .ic{flex:0 0 1.15rem;flex-shrink:0;width:1.15rem;color:#d9d0bd;font-size:1rem;text-align:center;transition:color .25s}
+.sk .universal-card__items li:hover .ic{color:var(--gold2)}
+.sk .skill-glyph{font-style:normal;line-height:1}
+.sk .skill-glyph--ai::before{content:"✦"}
+.sk .skill-glyph--game::before{content:"◇"}
+.sk .skill-glyph--tool::before{content:"•"}
+.sk .universal-card__items li>span{flex-shrink:0;white-space:nowrap;overflow-wrap:normal}
 .project-controls{margin-top:24px}
 .project-progress{position:relative;width:100%;height:44px;display:flex;align-items:center;touch-action:none;cursor:grab;user-select:none}
 .project-progress:active{cursor:grabbing}
@@ -137,13 +176,16 @@ h2 small{display:block;font:400 .95rem var(--sans);letter-spacing:0;color:var(--
 .project-arrows{display:flex;justify-content:flex-end;gap:10px;margin-top:8px}
 .project-arrow{width:44px;height:44px;border:1px solid var(--gold3);border-radius:50%;background:rgba(18,15,10,.75);color:var(--gold2);cursor:pointer;font-size:1.15rem;transition:all .25s}
 .project-arrow:hover{border-color:var(--gold2);background:rgba(201,162,75,.12)}
-@media(max-width:860px){.universal-card{padding:22px}.universal-card--split{grid-template-columns:1fr}.sk .universal-card{padding:28px}}
+@media(max-width:920px){.universal-card{padding:22px}.universal-card--split{grid-template-columns:1fr}.sk .universal-card{padding:24px}}
 @media(max-width:620px){.universal-card{padding:18px}.universal-card__media-grid{grid-template-columns:1fr;gap:10px;margin-bottom:18px}.universal-card--split{display:flex;flex-direction:column;gap:18px}.universal-card--split .universal-card__media-grid{margin-bottom:0}.universal-card__title{font-size:2.25rem}.universal-card__actions{display:grid;grid-template-columns:1fr}.universal-card__actions .btn{text-align:center}.project-controls{margin-top:18px}}
+@media(max-width:620px){.work-heading{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:20px}.work-heading__subtitle{margin:0}.project-viewer .universal-card__actions{display:flex}.project-viewer .universal-card__media-overlay{inset:10px auto auto 10px}}
 @media(max-width:620px){header .wrap{padding:0 18px}.mark{font-size:1.35rem}nav{gap:10px}.hero{overflow:hidden}.ct{margin:0 14px;padding:80px 18px}.soc{gap:18px 24px;flex-wrap:wrap}.mail{font-size:1.25rem;gap:8px}.facts div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}.facts div{padding:18px 0}}
 
 /* Skills */
-.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.sk .ic{width:1.6rem;text-align:center}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:18px}
+#stack{padding-bottom:100px}
+@media(max-width:1100px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.sk{grid-template-columns:1fr;gap:14px}#stack{padding-bottom:76px}.sk .universal-card{padding:22px}.sk .universal-card__items li{font-size:.84rem}}
 
 /* Experience */
 .job{display:grid;grid-template-columns:150px 1fr;gap:28px;padding:30px 0;border-top:1px solid var(--line)}
@@ -196,9 +238,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div>
 <div class="mq" aria-hidden="true"><div id="track"></div></div>
 
-<section id="work"><div class="wrap sec">
-  <h2>Selected work<small>Five projects across games, AI, and software</small></h2>
-  <div class="rv">
+<section id="work"><div class="wrap work-wrap">
+  <div class="work-heading rv">
+    <div><p class="work-heading__eyebrow">Selected projects</p><h2>Selected work</h2></div>
+    <p class="work-heading__subtitle">Five projects across games, AI, and software</p>
+  </div>
+  <div class="work-viewer-wrap rv">
     <article class="card universal-card project-viewer" id="projectViewer"></article>
     <div class="project-controls">
       <div class="project-progress" id="projectProgress" role="slider" aria-label="Project slider" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" tabindex="0">
@@ -251,7 +296,7 @@ function renderUniversalCard(config,root){
  var card=root||document.createElement(config.element||'article');
  card.className='card universal-card'+(config.className?' '+config.className:'')+(config.url?' has-stretched-link':'')+(config.reveal?' rv':'');
  card.replaceChildren();
- var hasContent=!!(config.title||config.subtitle||config.category||config.description||config.readMore||(config.items&&config.items.length)||(config.technologies&&config.technologies.length)||(config.metadata&&config.metadata.length)||(config.actions&&config.actions.length)||config.actionLabel);
+ var hasContent=!!(config.title||config.subtitle||config.category||config.description||config.readMore||(config.items&&config.items.length)||(config.highlights&&config.highlights.length)||(config.technologies&&config.technologies.length)||(config.metadata&&config.metadata.length)||(config.actions&&config.actions.length)||config.actionLabel);
  var mediaItems=config.media?(config.media.slice?config.media.slice():[config.media]):[];
  if(!Array.isArray(mediaItems))mediaItems=[mediaItems];
  if(config.image)mediaItems.unshift({type:'image',src:config.image,alt:config.alt,fit:config.fit,aspectRatio:config.aspectRatio,caption:config.caption,overlay:config.overlay});
@@ -368,11 +413,12 @@ function renderUniversalCard(config,root){
    body.appendChild(more);
   }
   var metadata=config.metadata||[];
+  var highlights=config.highlights||[];
   var technologies=config.technologies||[];
   var items=config.items||[];
   var actions=config.actions||[];
   if(config.actionLabel)actions=actions.concat([{label:config.actionLabel,url:config.actionUrl||config.url,disabled:!config.actionUrl&&!config.url,primary:!!(config.actionUrl||config.url),className:'project-action'}]);
-  if((metadata.length||technologies.length||actions.length)&&(config.description||config.subtitle||config.title)){
+  if((metadata.length||highlights.length||technologies.length||actions.length)&&(config.description||config.subtitle||config.title)){
    body.appendChild(document.createElement('hr')).className='universal-card__divider';
   }
   if(metadata.length){
@@ -388,6 +434,16 @@ function renderUniversalCard(config,root){
     meta.appendChild(li);
    });
    body.appendChild(meta);
+  }
+  if(highlights.length){
+   var highlightList=document.createElement('ul');
+   highlightList.className='universal-card__highlights';
+   highlights.forEach(function(highlight){
+    var li=document.createElement('li');
+    li.textContent=highlight;
+    highlightList.appendChild(li);
+   });
+   body.appendChild(highlightList);
   }
   if(technologies.length){
    var techList=document.createElement('ul');
@@ -419,15 +475,29 @@ function renderUniversalCard(config,root){
    var actionGroup=document.createElement('div');
    actionGroup.className='universal-card__actions';
    actions.forEach(function(action){
-    var element=action.url&&!action.disabled?document.createElement('a'):document.createElement('span');
-    element.className='btn'+(action.primary?' p':'')+(action.className?' '+action.className:'');
-    element.textContent=action.label;
-    if(element.tagName==='A'){
-     element.href=action.url;
-     element.target=action.target||'_blank';
-     element.rel=action.rel||'noopener noreferrer';
+    var element;
+    if(action.content){
+     element=document.createElement('details');
+     element.className='project-action-notes';
+     var summary=document.createElement('summary');
+     summary.className='btn project-action-notes__summary'+(action.className?' '+action.className:'');
+     summary.textContent=action.label;
+     var note=document.createElement('p');
+     note.className='project-action-notes__content';
+     note.textContent=action.content;
+     element.appendChild(summary);
+     element.appendChild(note);
     }else{
-     element.setAttribute('aria-disabled','true');
+     element=action.url&&!action.disabled?document.createElement('a'):document.createElement('span');
+     element.className='btn'+(action.primary?' p':'')+(action.className?' '+action.className:'');
+     element.textContent=action.label;
+     if(element.tagName==='A'){
+      element.href=action.url;
+      element.target=action.target||'_blank';
+      element.rel=action.rel||'noopener noreferrer';
+     }else{
+      element.setAttribute('aria-disabled','true');
+     }
     }
     actionGroup.appendChild(element);
    });
@@ -439,17 +509,16 @@ function renderUniversalCard(config,root){
 }
 window.PortfolioCard={render:renderUniversalCard};
 var skills=[
- {title:'Programming Languages',items:[['Python','devicon-python-plain'],['PHP','devicon-php-plain'],['SQL','devicon-mysql-plain'],['C++','devicon-cplusplus-plain'],['JavaScript','devicon-javascript-plain'],['GDScript','devicon-godot-plain'],['HTML','devicon-html5-plain'],['CSS','devicon-css3-plain']]},
- {title:'Frameworks and Technologies',items:[['React.js','devicon-react-original'],['Tailwind CSS','devicon-tailwindcss-original'],['Laravel','devicon-laravel-plain'],['Livewire','devicon-livewire-plain'],['Flutter','devicon-flutter-plain']]},
- {title:'Database and Backend',items:[['MySQL','devicon-mysql-plain'],['SQLite','devicon-sqlite-plain'],['XAMPP','devicon-apache-plain']]},
- {title:'Game Development',items:[['Godot Engine','devicon-godot-plain'],['GDevelop','devicon-godot-plain'],['Event-Based Scripting','devicon-godot-plain'],['2D Game Development','devicon-godot-plain']]},
- {title:'Development Tools',items:[['Git and GitHub','devicon-git-plain'],['Visual Studio Code','devicon-vscode-plain'],['Android Studio','devicon-androidstudio-plain'],['Docker','devicon-docker-plain'],['Linux and Linux Mint','devicon-linux-plain'],['Windows PowerShell','devicon-powershell-plain'],['Thunder Client','devicon-git-plain'],['Command-Line Tools','devicon-gnubash-plain']]},
- {title:'AI and Automation',items:[['LiteLLM','devicon-openai-plain'],['OpenCode','devicon-openai-plain'],['AI Agent Integration','devicon-openai-plain'],['Multi-Agent Workflows','devicon-openai-plain'],['LLM Routing','devicon-openai-plain'],['Automatic Model Failover','devicon-openai-plain'],['AI-Assisted Development','devicon-openai-plain']]},
- {title:'UI/UX and Design',items:[['Figma','devicon-figma-plain'],['Canva','devicon-canva-original'],['2D Asset Design','devicon-photoshop-plain'],['Basic UI/UX Design','devicon-figma-plain']]}
+ {title:'Programming Languages',category:'Core',subtitle:'Writing application and web logic.',items:[['Python','devicon-python-plain'],['PHP','devicon-php-plain'],['SQL','devicon-mysql-plain'],['C++','devicon-cplusplus-plain'],['JavaScript','devicon-javascript-plain'],['GDScript','devicon-godot-plain'],['HTML','devicon-html5-plain'],['CSS','devicon-css3-plain']]},
+ {title:'Frameworks and Technologies',category:'Core',subtitle:'Building web and cross-platform apps.',items:[['React.js','devicon-react-original'],['Tailwind CSS','devicon-tailwindcss-plain'],['Laravel','devicon-laravel-plain'],['Livewire','devicon-livewire-plain'],['Flutter','devicon-flutter-plain']]},
+ {title:'Database and Backend',category:'Core',subtitle:'Working with relational data and storage.',items:[['MySQL','devicon-mysql-plain'],['SQLite','devicon-sqlite-plain']]},
+ {title:'Game Development',category:'Exploring',subtitle:'Prototyping games and interactive systems.',items:[['Godot Engine','devicon-godot-plain'],['GDevelop','skill-glyph skill-glyph--game'],['Event-Based Scripting','skill-glyph skill-glyph--game'],['2D Game Development','skill-glyph skill-glyph--game']]},
+ {title:'Development Tools',category:'Everyday tools',subtitle:'Development environments, workflows, and design.',items:[['XAMPP','skill-glyph skill-glyph--tool'],['Git and GitHub','devicon-git-plain'],['Visual Studio Code','devicon-vscode-plain'],['Android Studio','devicon-androidstudio-plain'],['Docker','devicon-docker-plain'],['Windows PowerShell','devicon-powershell-plain'],['Linux and Linux Mint','devicon-linux-plain'],['Thunder Client','skill-glyph skill-glyph--tool'],['Command-Line Tools','devicon-gnubash-plain'],['Figma','devicon-figma-plain'],['Canva','devicon-canva-original'],['2D Asset Design','skill-glyph skill-glyph--tool'],['Basic UI/UX Design','skill-glyph skill-glyph--tool']]},
+ {title:'AI and Automation',category:'Exploring',subtitle:'Experimenting with model workflows and agents.',items:[['LiteLLM','skill-glyph skill-glyph--ai'],['OpenCode','skill-glyph skill-glyph--ai'],['AI Agent Integration','skill-glyph skill-glyph--ai'],['Multi-Agent Workflows','skill-glyph skill-glyph--ai'],['LLM Routing','skill-glyph skill-glyph--ai'],['Automatic Model Failover','skill-glyph skill-glyph--ai'],['AI-Assisted Development','skill-glyph skill-glyph--ai']]}
 ];
 var skillCards=document.getElementById('skillsCards');
 skills.forEach(function(skill){
- var card=renderUniversalCard({title:skill.title,items:skill.items.map(function(item){return {label:item[0],icon:item[1]}}),reveal:true});
+ var card=renderUniversalCard({title:skill.title,category:skill.category,subtitle:skill.subtitle,items:skill.items.map(function(item){return {label:item[0],icon:item[1]}}),reveal:true});
  skillCards.appendChild(card);
  io.observe(card);
 });
@@ -466,11 +535,11 @@ document.getElementById('yr').textContent=new Date().getFullYear();
 
 // Interactive project viewer
 var projects=[
- {title:'Tahu Reverse',category:'Full-Stack Web Development',role:'Full-Stack Developer',description:'Tahu Reverse is a custom web application developed for a local F&B brand specializing in tahu walik, a crispy Indonesian reversed-tofu snack. Rather than building an unnecessarily complex e-commerce platform, I focused on a lightweight, mobile-friendly product catalog and direct order-intake system for a local Indonesian food business. The application includes a lightweight administration panel for daily operations.',metadata:[{label:'Role',value:'Full-Stack Developer'}],technologies:['PHP 8.2','Laravel 12','SQLite','Blade','Tailwind CSS v4','Vite 7'],media:[{type:'video',sources:[{src:'public/videos/tahu-reverse-demo.webm',type:'video/webm'},{src:'public/videos/tahu-reverse-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/tahu-reverse-demo.webp',alt:'Tahu Reverse demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://steady-haupia-a5d88f.netlify.app',actionLabel:'Visit the demo'},
- {title:'AI Switchboard',category:'AI Engineering / Developer Tooling',role:'Developer',description:'AI Switchboard is a multi-model AI workflow that provides a unified interface for interacting with different AI models. LiteLLM handles routing, automatic switching, and fallback behavior based on commands and token limits. A global ai command is available through Windows PowerShell and integrated with OpenCode for AI-assisted coding and agent-based development.',metadata:[{label:'Role',value:'Developer'}],technologies:['LiteLLM','OpenCode','Windows PowerShell','CLI','AI Agents','LLM Routing'],media:[{type:'video',sources:[{src:'public/videos/ai-switchboard-demo.webm',type:'video/webm'},{src:'public/videos/ai-switchboard-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/ai-switchboard-demo.webp',alt:'AI Switchboard demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}]},
- {title:'Masquerade',category:'Game Development',event:'Global Game Jam 2025 — Ciomas',role:'Game Developer',description:'A game development project created during Global Game Jam 2025 in Ciomas. It represents experience developing a game collaboratively within a time-constrained environment.',metadata:[{label:'Event',value:'Global Game Jam 2025 — Ciomas'},{label:'Role',value:'Game Developer'}],technologies:['Godot Engine','Python'],media:[{type:'video',sources:[{src:'public/videos/masquerade-demo.webm',type:'video/webm'},{src:'public/videos/masquerade-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/masquerade-demo.webp',alt:'Masquerade demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://panduputran.itch.io/masquerade',actionLabel:'View on itch.io'},
- {title:'Jejak Api',category:'Game Development',event:'Gimersia 2026 — Online',role:'Game Developer',description:'A game development project created for Gimersia 2026, an online game development event. It was developed using GDevelop and its event-based scripting workflow, then published on itch.io.',metadata:[{label:'Event',value:'Gimersia 2026 — Online'},{label:'Role',value:'Game Developer'}],technologies:['GDevelop','Event-Based Scripting'],media:[{type:'video',sources:[{src:'video-showcase/assets/jejak-api-demo.webm',type:'video/webm'},{src:'video-showcase/assets/jejak-api-demo.mp4',type:'video/mp4'}],poster:'assets/projects/jejak-api-placeholder.svg',alt:'Jejak Api demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://humangokil-studio.itch.io/jejak-api',actionLabel:'View on itch.io'},
- {title:'Obsidian Requiem',category:'Independent Game Development',year:'2025',role:'Solo Game Developer',description:'An independent game development project representing experience experimenting with game mechanics, implementation, and the overall game development process.',metadata:[{label:'Year',value:'2025'},{label:'Role',value:'Solo Game Developer'}],technologies:['Game Development'],media:[{type:'video',sources:[{src:'public/videos/obsidian-requiem-demo.webm',type:'video/webm'},{src:'public/videos/obsidian-requiem-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/obsidian-requiem-demo.webp',alt:'Obsidian Requiem demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://teambravexpplg1.itch.io/obsidian-requiem',actionLabel:'View on itch.io'}
+ {title:'Tahu Reverse',category:'Full-Stack Web Development',role:'Full-Stack Developer',description:'Tahu Reverse is a lightweight, mobile-friendly product catalog and direct order-intake app built for a tahu walik brand. It avoids unnecessary e-commerce complexity while supporting daily operations with a simple admin panel.',metadata:[{label:'Role',value:'Full-Stack Developer'}],highlights:['Stock locking during order intake','Protected admin panel under configurable ADMIN_PATH'],technologies:['PHP 8.2','Laravel 12','SQLite','Blade','Tailwind CSS v4','Vite 7'],media:[{type:'video',sources:[{src:'public/videos/tahu-reverse-demo.webm',type:'video/webm'},{src:'public/videos/tahu-reverse-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/tahu-reverse-demo.webp',alt:'Tahu Reverse demo video',overlay:'Demo preview',fit:'contain',aspectRatio:'16 / 10',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://steady-haupia-a5d88f.netlify.app',actions:[{label:'Visit the demo',url:'https://steady-haupia-a5d88f.netlify.app',primary:true},{label:'Project notes',content:'The admin route is configurable through ADMIN_PATH rather than being tied to a fixed public URL.'}]},
+ {title:'AI Switchboard',category:'AI Engineering / Developer Tooling',role:'Developer',description:'AI Switchboard is a multi-model AI workflow that provides a unified interface for interacting with different AI models. LiteLLM handles routing, automatic switching, and fallback behavior based on commands and token limits. A global ai command is available through Windows PowerShell and integrated with OpenCode for AI-assisted coding and agent-based development.',metadata:[{label:'Role',value:'Developer'}],technologies:['LiteLLM','OpenCode','Windows PowerShell','CLI','AI Agents','LLM Routing'],media:[{type:'video',sources:[{src:'public/videos/ai-switchboard-demo.webm',type:'video/webm'},{src:'public/videos/ai-switchboard-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/ai-switchboard-demo.webp',alt:'AI Switchboard demo video',overlay:'Demo preview',fit:'contain',aspectRatio:'16 / 10',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}]},
+ {title:'Masquerade',category:'Game Development',event:'Global Game Jam 2025 — Ciomas',role:'Game Developer',description:'A game development project created during Global Game Jam 2025 in Ciomas. It represents experience developing a game collaboratively within a time-constrained environment.',metadata:[{label:'Event',value:'Global Game Jam 2025 — Ciomas'},{label:'Role',value:'Game Developer'}],technologies:['Godot Engine','Python'],media:[{type:'video',sources:[{src:'public/videos/masquerade-demo.webm',type:'video/webm'},{src:'public/videos/masquerade-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/masquerade-demo.webp',alt:'Masquerade demo video',overlay:'Demo preview',fit:'contain',aspectRatio:'16 / 10',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://panduputran.itch.io/masquerade',actionLabel:'View on itch.io'},
+ {title:'Jejak Api',category:'Game Development',event:'Gimersia 2026 — Online',role:'Game Developer',description:'A game development project created for Gimersia 2026, an online game development event. It was developed using GDevelop and its event-based scripting workflow, then published on itch.io.',metadata:[{label:'Event',value:'Gimersia 2026 — Online'},{label:'Role',value:'Game Developer'}],technologies:['GDevelop','Event-Based Scripting'],media:[{type:'video',sources:[{src:'video-showcase/assets/jejak-api-demo.webm',type:'video/webm'},{src:'video-showcase/assets/jejak-api-demo.mp4',type:'video/mp4'}],poster:'assets/projects/jejak-api-placeholder.svg',alt:'Jejak Api demo video',overlay:'Demo preview',fit:'contain',aspectRatio:'16 / 10',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://humangokil-studio.itch.io/jejak-api',actionLabel:'View on itch.io'},
+ {title:'Obsidian Requiem',category:'Independent Game Development',year:'2025',role:'Solo Game Developer',description:'An independent game development project representing experience experimenting with game mechanics, implementation, and the overall game development process.',metadata:[{label:'Year',value:'2025'},{label:'Role',value:'Solo Game Developer'}],technologies:['Game Development'],media:[{type:'video',sources:[{src:'public/videos/obsidian-requiem-demo.webm',type:'video/webm'},{src:'public/videos/obsidian-requiem-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/obsidian-requiem-demo.webp',alt:'Obsidian Requiem demo video',overlay:'Demo preview',fit:'contain',aspectRatio:'16 / 10',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://teambravexpplg1.itch.io/obsidian-requiem',actionLabel:'View on itch.io'}
 ];
 var projectIndex=0,dragging=false;
 var projectMedia=document.getElementById('projectMedia');

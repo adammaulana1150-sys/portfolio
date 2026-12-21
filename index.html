@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adam Maulana Hakim – Aspiring Software Developer</title>
-<meta name="description" content="Adam Maulana Hakim is an aspiring software developer interested in game development, full-stack development, AI engineering, and automation.">
+<title>Adam Maulana Hakim – Full-Stack Software Developer</title>
+<meta name="description" content="Adam Maulana Hakim is a full-stack software developer with experience in game development, Android App development, AI engineering, and automation.">
 <meta property="og:title" content="Adam Maulana Hakim — Software Developer">
 <meta property="og:description" content="Full-stack development, game development, and AI engineering projects by Adam Maulana Hakim.">
 <meta property="og:type" content="website">
@@ -137,9 +137,16 @@ h2 small{display:block;font:400 .95rem var(--sans);letter-spacing:0;color:var(--
 .project-arrows{display:flex;justify-content:flex-end;gap:10px;margin-top:8px}
 .project-arrow{width:44px;height:44px;border:1px solid var(--gold3);border-radius:50%;background:rgba(18,15,10,.75);color:var(--gold2);cursor:pointer;font-size:1.15rem;transition:all .25s}
 .project-arrow:hover{border-color:var(--gold2);background:rgba(201,162,75,.12)}
+.project-viewer .project-arrows{position:absolute;inset:50% 12px auto;z-index:5;display:flex;justify-content:space-between;gap:10px;margin:0;transform:translateY(-50%);pointer-events:none}
+.project-viewer .project-arrow{flex:0 0 44px;pointer-events:auto;background:rgba(6,6,6,.82);backdrop-filter:blur(8px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
+.project-viewer .universal-card__media-frame{aspect-ratio:16 / 10}
+.project-viewer .universal-card__media-frame img,.project-viewer .universal-card__media-frame video{transition:transform .55s ease}
+.project-viewer .universal-card__media-frame:hover img,.project-viewer .universal-card__media-frame:hover video{transform:scale(1.02)}
+.project-viewer[data-card-variant="text-only"] .project-arrows{position:relative;inset:auto;justify-content:space-between;margin-top:18px;transform:none}
 @media(max-width:860px){.universal-card{padding:22px}.universal-card--split{grid-template-columns:1fr}.sk .universal-card{padding:28px}}
 @media(max-width:620px){.universal-card{padding:18px}.universal-card__media-grid{grid-template-columns:1fr;gap:10px;margin-bottom:18px}.universal-card--split{display:flex;flex-direction:column;gap:18px}.universal-card--split .universal-card__media-grid{margin-bottom:0}.universal-card__title{font-size:2.25rem}.universal-card__actions{display:grid;grid-template-columns:1fr}.universal-card__actions .btn{text-align:center}.project-controls{margin-top:18px}}
-@media(max-width:620px){header .wrap{padding:0 18px}.mark{font-size:1.35rem}nav{gap:10px}.hero{overflow:hidden}.ct{margin:0 14px;padding:80px 18px}.soc{gap:18px 24px;flex-wrap:wrap}.mail{font-size:1.25rem;gap:8px}.facts div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}.facts div{padding:18px 0}}
+@media(max-width:620px){.project-viewer{padding:14px;border-radius:15px}.project-viewer .universal-card__media-grid{margin:0 0 18px}.project-viewer .universal-card__media-frame{border-radius:10px}.project-viewer .universal-card__body{padding:0 3px 4px}.project-viewer .universal-card__title{font-size:2rem;margin-bottom:10px}.project-viewer .universal-card__description{font-size:.94rem;line-height:1.6}.project-viewer .universal-card__technologies{gap:7px}.project-viewer .universal-card__technologies li{font-size:.76rem;padding:5px 9px}.project-viewer .project-arrows{inset:50% 8px auto}.project-viewer .project-arrow{flex-basis:42px;width:42px;height:42px}.project-controls{margin-top:14px}.project-progress{height:48px}header .wrap{height:auto;min-height:68px;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:2px;padding:8px 18px}.mark{font-size:1.3rem;line-height:1.2;white-space:nowrap}nav{width:100%;justify-content:space-between;gap:0;font-size:.82rem}.hero{overflow:hidden}.ct{margin:0 14px;padding:80px 18px}.soc{gap:18px 24px;flex-wrap:wrap}.mail{font-size:1.25rem;gap:8px}.facts div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}.facts div{padding:18px 0}}
+@media(max-width:380px){.project-viewer{padding:11px}.project-viewer .universal-card__title{font-size:1.8rem}.project-viewer .universal-card__metadata{gap:6px 12px;font-size:.82rem}.project-viewer .project-arrow{flex-basis:38px;width:38px;height:38px}.project-dot{width:15px;height:15px}}
 
 /* Skills */
 .sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
@@ -178,7 +185,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="wrap">
   <div class="hero">
     <div>
-      <p class="hello">Aspiring software developer</p>
+      <p class="hello">Full-Stack Software Developer</p>
       <h1 class="foil">Adam<br>Maulana</h1>
       <p class="tag">Building practical software and exploring what comes next.</p>
       <p class="lede">I enjoy developing real-world applications, building games independently and collaboratively, and experimenting with emerging technologies. I’m especially interested in integrating AI models and agents into practical development workflows while learning new frameworks and tools.</p>
@@ -188,7 +195,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="arch" aria-label="Adam Maulana Hakim"><span class="foil">AM</span></div></div>
   </div>
   <div class="facts">
-    <div><b class="foil">5</b><span>Portfolio projects</span></div>
+    <div><b class="foil">8</b><span>Portfolio projects</span></div>
     <div><b class="foil">3</b><span>Game projects</span></div>
     <div><b class="foil">AI</b><span>Workflows and agents</span></div>
     <div><b class="foil">Always</b><span>Learning and building</span></div>
@@ -197,11 +204,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="mq" aria-hidden="true"><div id="track"></div></div>
 
 <section id="work"><div class="wrap sec">
-  <h2>Selected work<small>Five projects across games, AI, and software</small></h2>
+  <h2>Selected work<small>Eight projects across mobile apps, games, AI, and software</small></h2>
   <div class="rv">
     <article class="card universal-card project-viewer" id="projectViewer"></article>
     <div class="project-controls">
-      <div class="project-progress" id="projectProgress" role="slider" aria-label="Project slider" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" tabindex="0">
+      <div class="project-progress" id="projectProgress" role="slider" aria-label="Project slider" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1" tabindex="0">
         <div class="project-progress-line"></div>
         <div class="project-dots" id="projectDots"></div>
       </div>
@@ -467,6 +474,9 @@ document.getElementById('yr').textContent=new Date().getFullYear();
 // Interactive project viewer
 var projects=[
  {title:'Tahu Reverse',category:'Full-Stack Web Development',role:'Full-Stack Developer',description:'Tahu Reverse is a custom web application developed for a local F&B brand specializing in tahu walik, a crispy Indonesian reversed-tofu snack. Rather than building an unnecessarily complex e-commerce platform, I focused on a lightweight, mobile-friendly product catalog and direct order-intake system for a local Indonesian food business. The application includes a lightweight administration panel for daily operations.',metadata:[{label:'Role',value:'Full-Stack Developer'}],technologies:['PHP 8.2','Laravel 12','SQLite','Blade','Tailwind CSS v4','Vite 7'],media:[{type:'video',sources:[{src:'public/videos/tahu-reverse-demo.webm',type:'video/webm'},{src:'public/videos/tahu-reverse-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/tahu-reverse-demo.webp',alt:'Tahu Reverse demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://steady-haupia-a5d88f.netlify.app',actionLabel:'Visit the demo'},
+ {title:'Money Tracker',category:'Android App Development',role:'Full-Stack Developer',description:'An Android app for tracking money and organizing personal finances. Released on Uptodown.',metadata:[{label:'Role',value:'Full-Stack Developer'},{label:'Platform',value:'Android'}],technologies:['Kotlin']},
+ {title:'Password Saver',category:'Android App Development',role:'Full-Stack Developer',description:'An Android app for saving and organizing passwords. Released on Uptodown.',metadata:[{label:'Role',value:'Full-Stack Developer'},{label:'Platform',value:'Android'}],technologies:['Kotlin']},
+ {title:'Uang Kas Management',category:'Android App Development',role:'Full-Stack Developer',description:'An Android app for managing uang kas. Released on Uptodown.',metadata:[{label:'Role',value:'Full-Stack Developer'},{label:'Platform',value:'Android'}],technologies:['Kotlin']},
  {title:'AI Switchboard',category:'AI Engineering / Developer Tooling',role:'Developer',description:'AI Switchboard is a multi-model AI workflow that provides a unified interface for interacting with different AI models. LiteLLM handles routing, automatic switching, and fallback behavior based on commands and token limits. A global ai command is available through Windows PowerShell and integrated with OpenCode for AI-assisted coding and agent-based development.',metadata:[{label:'Role',value:'Developer'}],technologies:['LiteLLM','OpenCode','Windows PowerShell','CLI','AI Agents','LLM Routing'],media:[{type:'video',sources:[{src:'public/videos/ai-switchboard-demo.webm',type:'video/webm'},{src:'public/videos/ai-switchboard-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/ai-switchboard-demo.webp',alt:'AI Switchboard demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}]},
  {title:'Masquerade',category:'Game Development',event:'Global Game Jam 2025 — Ciomas',role:'Game Developer',description:'A game development project created during Global Game Jam 2025 in Ciomas. It represents experience developing a game collaboratively within a time-constrained environment.',metadata:[{label:'Event',value:'Global Game Jam 2025 — Ciomas'},{label:'Role',value:'Game Developer'}],technologies:['Godot Engine','Python'],media:[{type:'video',sources:[{src:'public/videos/masquerade-demo.webm',type:'video/webm'},{src:'public/videos/masquerade-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/masquerade-demo.webp',alt:'Masquerade demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://panduputran.itch.io/masquerade',actionLabel:'View on itch.io'},
  {title:'Jejak Api',category:'Game Development',event:'Gimersia 2026 — Online',role:'Game Developer',description:'A game development project created for Gimersia 2026, an online game development event. It was developed using GDevelop and its event-based scripting workflow, then published on itch.io.',metadata:[{label:'Event',value:'Gimersia 2026 — Online'},{label:'Role',value:'Game Developer'}],technologies:['GDevelop','Event-Based Scripting'],media:[{type:'video',sources:[{src:'video-showcase/assets/jejak-api-demo.webm',type:'video/webm'},{src:'video-showcase/assets/jejak-api-demo.mp4',type:'video/mp4'}],poster:'assets/projects/jejak-api-placeholder.svg',alt:'Jejak Api demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://humangokil-studio.itch.io/jejak-api',actionLabel:'View on itch.io'},
@@ -474,13 +484,19 @@ var projects=[
 ];
 var projectIndex=0,dragging=false;
 var projectMedia=document.getElementById('projectMedia');
+var projectViewer=document.getElementById('projectViewer');
 var projectProgress=document.getElementById('projectProgress');
 var projectDots=document.getElementById('projectDots');
 var projectLine=document.querySelector('.project-progress-line');
+var projectControls=document.querySelector('.project-controls');
+var projectArrows=document.querySelector('.project-arrows');
 function renderProject(index){
  projectIndex=(index+projects.length)%projects.length;
  var p=projects[projectIndex];
- renderUniversalCard(Object.assign({layout:'split'},p),projectViewer);
+ projectControls.appendChild(projectArrows);
+ renderUniversalCard(Object.assign({layout:'split',className:'project-viewer'},p),projectViewer);
+ var mediaFrame=projectViewer.querySelector('.universal-card__media-frame');
+ (mediaFrame||projectViewer).appendChild(projectArrows);
  var activeVideo=projectViewer.querySelector('video');
  projectViewer.querySelectorAll('video').forEach(function(video){video.pause()});
  if(activeVideo){

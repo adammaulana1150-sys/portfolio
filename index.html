@@ -142,30 +142,41 @@ h2 small{display:block;font:400 .95rem var(--sans);letter-spacing:0;color:var(--
 .project-viewer .universal-card__media-frame{aspect-ratio:16 / 10}
 .project-viewer .universal-card__media-frame img,.project-viewer .universal-card__media-frame video{transition:transform .55s ease}
 .project-viewer .universal-card__media-frame:hover img,.project-viewer .universal-card__media-frame:hover video{transform:scale(1.02)}
+.project-viewer[data-project-id="magnus-kotlin"] .universal-card__media-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:10px}
+.project-viewer[data-project-id="magnus-kotlin"] .universal-card__media-frame{aspect-ratio:var(--card-aspect-ratio,36 / 82)}
+.project-viewer[data-project-id="magnus-kotlin"] .universal-card__media-frame img{object-fit:contain}
 .project-viewer[data-card-variant="text-only"] .project-arrows{position:relative;inset:auto;justify-content:space-between;margin-top:18px;transform:none}
 @media(max-width:860px){.universal-card{padding:22px}.universal-card--split{grid-template-columns:1fr}.sk .universal-card{padding:28px}}
 @media(max-width:620px){.universal-card{padding:18px}.universal-card__media-grid{grid-template-columns:1fr;gap:10px;margin-bottom:18px}.universal-card--split{display:flex;flex-direction:column;gap:18px}.universal-card--split .universal-card__media-grid{margin-bottom:0}.universal-card__title{font-size:2.25rem}.universal-card__actions{display:grid;grid-template-columns:1fr}.universal-card__actions .btn{text-align:center}.project-controls{margin-top:18px}}
-@media(max-width:620px){.project-viewer{padding:14px;border-radius:15px}.project-viewer .universal-card__media-grid{margin:0 0 18px}.project-viewer .universal-card__media-frame{border-radius:10px}.project-viewer .universal-card__body{padding:0 3px 4px}.project-viewer .universal-card__title{font-size:2rem;margin-bottom:10px}.project-viewer .universal-card__description{font-size:.94rem;line-height:1.6}.project-viewer .universal-card__technologies{gap:7px}.project-viewer .universal-card__technologies li{font-size:.76rem;padding:5px 9px}.project-viewer .project-arrows{inset:50% 8px auto}.project-viewer .project-arrow{flex-basis:42px;width:42px;height:42px}.project-controls{margin-top:14px}.project-progress{height:48px}header .wrap{height:auto;min-height:68px;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:2px;padding:8px 18px}.mark{font-size:1.3rem;line-height:1.2;white-space:nowrap}nav{width:100%;justify-content:space-between;gap:0;font-size:.82rem}.hero{overflow:hidden}.ct{margin:0 14px;padding:80px 18px}.soc{gap:18px 24px;flex-wrap:wrap}.mail{font-size:1.25rem;gap:8px}.facts div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}.facts div{padding:18px 0}}
+@media(max-width:620px){.project-viewer{padding:14px;border-radius:15px}.project-viewer .universal-card__media-grid{margin:0 0 18px}.project-viewer[data-project-id="magnus-kotlin"] .universal-card__media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.project-viewer .universal-card__media-frame{border-radius:10px}.project-viewer .universal-card__body{padding:0 3px 4px}.project-viewer .universal-card__title{font-size:2rem;margin-bottom:10px}.project-viewer .universal-card__description{font-size:.94rem;line-height:1.6}.project-viewer .universal-card__technologies{gap:7px}.project-viewer .universal-card__technologies li{font-size:.76rem;padding:5px 9px}.project-viewer .project-arrows{inset:50% 8px auto}.project-viewer .project-arrow{flex-basis:42px;width:42px;height:42px}.project-controls{margin-top:14px}.project-progress{height:48px}header .wrap{height:auto;min-height:68px;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:2px;padding:8px 18px}.mark{font-size:1.3rem;line-height:1.2;white-space:nowrap}nav{width:100%;justify-content:space-between;gap:0;font-size:.82rem}.hero{overflow:hidden}.ct{margin:0 14px;padding:80px 18px}.soc{gap:18px 24px;flex-wrap:wrap}.mail{font-size:1.25rem;gap:8px}.facts div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}.facts div{padding:18px 0}}
 @media(max-width:380px){.project-viewer{padding:11px}.project-viewer .universal-card__title{font-size:1.8rem}.project-viewer .universal-card__metadata{gap:6px 12px;font-size:.82rem}.project-viewer .project-arrow{flex-basis:38px;width:38px;height:38px}.project-dot{width:15px;height:15px}}
+.project-viewer[data-project-id="magnus-kotlin"] .universal-card__media-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:420px;gap:8px;margin-inline:auto}
+.project-viewer[data-project-id="uang-kas-management"] .universal-card__media-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:420px;gap:8px;margin-inline:auto}
+.project-viewer[data-project-id="uang-kas-management"] .universal-card__media-frame{aspect-ratio:var(--card-aspect-ratio,36 / 82)}
+.project-viewer[data-project-id="uang-kas-management"] .universal-card__media-frame img{object-fit:contain}
 
 .logo{display:inline-flex;flex:none}.logo svg{width:1em;height:1em}
 /* Thread timeline */
-.thread{position:relative;list-style:none;padding:0}
+.timeline-section{padding-top:72px}
+.timeline-section>.wrap::before{margin-bottom:38px}
+.timeline-section .sec{display:block}
+.timeline-section h2{position:static;margin-bottom:24px}
+.thread{position:relative;max-width:880px;list-style:none;padding:0 0 0 34px;margin:0}
 .thread>svg{position:absolute;inset:0;width:100%;height:100%;fill:none;pointer-events:none;overflow:visible}
 .thread .ghost{stroke:var(--line);stroke-width:2;stroke-dasharray:3 7}
 .thread .live{stroke:var(--gold2);stroke-width:2.5;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(235,210,143,.7))}
-.thread li{position:relative;width:44%;min-height:150px;padding-bottom:12px}
-.thread li:nth-of-type(odd){text-align:right}
-.thread li:nth-of-type(even){margin-left:56%}
-.knot{position:absolute;top:8px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:2px solid var(--gold3);transition:background .4s,box-shadow .4s,border-color .4s}
-li:nth-of-type(odd) .knot{right:-11%}li:nth-of-type(even) .knot{left:-17%}
-li.tied .knot{background:var(--gold);border-color:var(--gold2);box-shadow:0 0 0 6px rgba(201,162,75,.16),0 0 24px var(--gold)}
-.thread h3{font:400 1.75rem/1.15 var(--serif);color:var(--gold2)}
-.thread p{color:var(--muted);margin-top:8px}.thread p a{color:var(--ink);text-decoration:underline}
-.thread .tools{display:flex;flex-wrap:wrap;gap:12px}li:nth-of-type(odd) .tools{justify-content:flex-end}
-.school{margin-top:28px;text-align:center;color:var(--muted)}
-@media(max-width:620px){.thread li:nth-of-type(odd),.thread li:nth-of-type(even){width:auto;margin:0;padding:0 0 34px 64px;min-height:0;text-align:left}
-li:nth-of-type(odd) .knot{left:4px;right:auto}li:nth-of-type(even) .knot{left:28px}.thread li:nth-of-type(odd) .tools{justify-content:flex-start}}
+.thread li{position:relative;width:auto;min-height:0;margin:0;padding:0 0 15px;text-align:left}
+.knot{position:absolute;top:6px;left:-33px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--gold3);transition:background .4s,box-shadow .4s,border-color .4s}
+.thread li.tied .knot{background:var(--gold);border-color:var(--gold2);box-shadow:0 0 0 5px rgba(201,162,75,.16),0 0 20px var(--gold)}
+.thread li:last-child .knot{background:var(--gold2);border-color:#fff1b8;animation:timeline-pulse 2.5s ease-in-out infinite}
+@keyframes timeline-pulse{50%{transform:scale(1.2);box-shadow:0 0 0 7px rgba(235,210,143,.14),0 0 24px var(--gold2)}}
+.thread h3{font:400 1.42rem/1.15 var(--serif);color:var(--gold2)}
+.thread p{color:var(--muted);margin-top:4px;line-height:1.5}.thread p a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.thread .tools{display:flex;flex-wrap:wrap;align-items:center;gap:7px 12px;margin-top:8px}
+.thread .tools-label{color:var(--gold);font-size:.77rem;font-weight:600}
+.thread .tool-item{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:.8rem;line-height:1.3}
+.thread .tool-item .ic{font-size:1.45rem;color:var(--gold2)}
+@media(max-width:620px){.timeline-section{padding-top:58px}.timeline-section>.wrap::before{margin-bottom:30px}.timeline-section h2{margin-bottom:20px}.thread{padding-left:30px}.thread li{padding-bottom:14px}.knot{left:-29px;width:13px;height:13px}.thread h3{font-size:1.3rem}.thread p{font-size:.93rem}.thread .tools{gap:7px 10px}.thread .tool-item{font-size:.76rem}.thread .tool-item .ic{font-size:1.35rem}}
 /* Skills */
 .sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
 .sk .ic{width:1.6rem;text-align:center}
@@ -190,6 +201,19 @@ li:nth-of-type(odd) .knot{left:4px;right:auto}li:nth-of-type(even) .knot{left:28
 footer{margin-top:90px;border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.88rem}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+/* Compact project card on desktop */
+@media(min-width:861px){
+.project-viewer{padding:22px}
+.project-viewer .universal-card__category{font-size:.74rem;margin-bottom:4px}
+.project-viewer .universal-card__title{font-size:2.1rem;margin-bottom:8px}
+.project-viewer .universal-card__description,.project-viewer .universal-card__read-more{font-size:.9rem;line-height:1.55}
+.project-viewer .universal-card__divider{margin:12px 0}
+.project-viewer .universal-card__metadata{font-size:.8rem;gap:4px 14px;margin-bottom:10px}
+.project-viewer .universal-card__technologies{font-size:.78rem;gap:4px 12px;margin-bottom:14px}
+.project-viewer .universal-card__actions .btn{padding:8px 16px;font-size:.85rem}
+.project-controls{margin-top:8px}
+}
+.project-viewer .universal-card__media-grid.has-multiple-media{position:relative;align-self:start}
 </style>
 </head>
 <body>
@@ -213,7 +237,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="arch" aria-label="Adam Maulana Hakim"><span class="foil">AM</span></div></div>
   </div>
   <div class="facts">
-    <div><b class="foil">8</b><span>Portfolio projects</span></div>
+    <div><b class="foil">9</b><span>Portfolio projects</span></div>
     <div><b class="foil">3</b><span>Game projects</span></div>
     <div><b class="foil">AI</b><span>Workflows and agents</span></div>
     <div><b class="foil">Always</b><span>Learning and building</span></div>
@@ -222,11 +246,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="mq" aria-hidden="true"><div id="track"></div></div>
 
 <section id="work"><div class="wrap sec">
-  <h2>Selected work<small>Eight projects, from a tahu walik shop to game jam builds</small></h2>
+  <h2>Selected work<small>Nine projects, from Android apps to game jam builds</small></h2>
   <div class="rv">
     <article class="card universal-card project-viewer" id="projectViewer"></article>
     <div class="project-controls">
-      <div class="project-progress" id="projectProgress" role="slider" aria-label="Project slider" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1" tabindex="0">
+      <div class="project-progress" id="projectProgress" role="slider" aria-label="Project slider" aria-valuemin="1" aria-valuemax="9" aria-valuenow="1" tabindex="0">
         <div class="project-progress-line"></div>
         <div class="project-dots" id="projectDots"></div>
       </div>
@@ -247,20 +271,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </div></section>
 
-<section id="journey"><div class="wrap sec">
-  <h2>Timeline<small>One thread, from solo dev to freelance</small></h2>
-  <div>
+<section id="journey" class="timeline-section"><div class="wrap sec">
+  <h2>Timeline<small>From my first code at 12 to freelancing</small></h2>
   <ol class="thread" id="thread"><svg aria-hidden="true"><path class="ghost"/><path class="live"/></svg>
-    <li><span class="knot"></span><div><h3>Solo developer</h3><p>Where it started: building on my own and learning as I went.</p></div></li>
-    <li><span class="knot"></span><div><h3>Frontend developer, at 15</h3><p>Built a Duolingo-style puzzle game for the web.</p><p class="tools" data-tools="HTML,CSS,JavaScript"></p></div></li>
-    <li><span class="knot"></span><div><h3>Backend developer</h3><p>Moved behind the screen. This is where I learned SQL and PHP.</p><p class="tools" data-tools="SQL,PHP"></p></div></li>
-    <li><span class="knot"></span><div><h3>Full-stack developer</h3><p>Put both halves together in <a href="#work">Tahu Reverse</a>, a catalog and ordering app with its own admin panel.</p><p class="tools" data-tools="Laravel,SQLite,Tailwind CSS"></p></div></li>
-    <li><span class="knot"></span><div><h3>Game developer</h3><p>Programmed Masquerade (Global Game Jam 2025), Obsidian Requiem and Jejak Api (Gimersia 2026).</p><p class="tools" data-tools="Godot Engine,GDevelop"></p></div></li>
-    <li><span class="knot"></span><div><h3>Android developer</h3><p>Shipped Uang Kas Management, Money Tracker and Password Saver.</p><p class="tools" data-tools="Kotlin,Jetpack Compose"></p></div></li>
-    <li><span class="knot"></span><div><h3>Freelancer, now</h3><p>Building a range of projects, one knot at a time.</p></div></li>
+    <li><span class="knot"></span><div><h3>Started at 12</h3><p>I began learning to code on my own.</p></div></li>
+    <li><span class="knot"></span><div><h3>Frontend, at 15</h3><p>Built a web calculator, a random number generator and a Duolingo-style puzzle game.</p><p class="tools" data-tools="HTML,CSS,JavaScript"></p></div></li>
+    <li><span class="knot"></span><div><h3>Into the backend</h3><p>Learned SQL and PHP to power my own experiments.</p><p class="tools" data-tools="MySQL,PHP"></p></div></li>
+    <li><span class="knot"></span><div><h3>Going full-stack</h3><p>Put both halves together in <a href="#work">Tahu Reverse</a>, a catalog and ordering app with its own admin panel.</p><p class="tools" data-tools="Laravel,SQLite,Tailwind CSS"></p></div></li>
+    <li><span class="knot"></span><div><h3>Making games</h3><p>Helped program Masquerade (Global Game Jam 2025), developed Obsidian Requiem solo, and worked on Jejak Api (Gimersia 2026).</p><p class="tools" data-tools="Godot Engine,GDevelop"></p></div></li>
+    <li><span class="knot"></span><div><h3>Building for Android</h3><p>Shipped Uang Kas Management, Magnus Kotlin, Money Tracker and Password Saver, all solo projects.</p><p class="tools" data-tools="Kotlin,Jetpack Compose"></p></div></li>
+    <li><span class="knot"></span><div><h3>Freelancing now</h3><p>Taking on client work across web, games and Android. <a href="#contact">Get in touch</a></p></div></li>
   </ol>
-  <p class="school">Last school: SMK Amaliah 1, PPLG (software and game development).</p>
-  </div>
 </div></section>
 
 <section id="stack"><div class="wrap sec">
@@ -294,6 +315,7 @@ function renderUniversalCard(config,root){
  config=config||{};
  var card=root||document.createElement(config.element||'article');
  card.className='card universal-card'+(config.className?' '+config.className:'')+(config.url?' has-stretched-link':'')+(config.reveal?' rv':'');
+ card.dataset.projectId=config.projectId||'';
  card.replaceChildren();
  var hasContent=!!(config.title||config.subtitle||config.category||config.description||config.readMore||(config.items&&config.items.length)||(config.technologies&&config.technologies.length)||(config.metadata&&config.metadata.length)||(config.actions&&config.actions.length)||config.actionLabel);
  var mediaItems=config.media?(config.media.slice?config.media.slice():[config.media]):[];
@@ -503,7 +525,21 @@ var tr=document.getElementById('track');
 $('.sk .ic').forEach(function(i){var c=i.cloneNode(true);c.className=c.className.replace('ic','').trim();tr.appendChild(c)});tr.innerHTML+=tr.innerHTML;
 // thread timeline: string through the knots, drawn as you scroll
 var thread=document.getElementById('thread'),lis=thread.querySelectorAll('li'),live=thread.querySelector('.live'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,len=0,ys=[];
-thread.querySelectorAll('.tools').forEach(function(t){t.dataset.tools.split(',').forEach(function(n){var i=logo(n);i.removeAttribute('aria-hidden');i.title=n;i.setAttribute('role','img');i.setAttribute('aria-label',n);t.appendChild(i)})});
+thread.querySelectorAll('.tools').forEach(function(t){
+ var techLabel=document.createElement('span');
+ techLabel.className='tools-label';
+ techLabel.textContent='Tech:';
+ t.appendChild(techLabel);
+ t.dataset.tools.split(',').forEach(function(n){
+  var item=document.createElement('span');
+  item.className='tool-item';
+  item.appendChild(logo(n));
+  var name=document.createElement('span');
+  name.textContent=n;
+  item.appendChild(name);
+  t.appendChild(item);
+ });
+});
 function pull(){
  var r=thread.getBoundingClientRect(),end=still?1e6:innerHeight*.7-r.top,f=ys.length?Math.max(0,Math.min(1,(end-ys[0])/(ys[ys.length-1]-ys[0]))):0;
  live.style.strokeDasharray=len;live.style.strokeDashoffset=len*(1-f);
@@ -531,13 +567,14 @@ document.getElementById('yr').textContent=new Date().getFullYear();
 // Interactive project viewer
 var projects=[
  {title:'Tahu Reverse',category:'Full-Stack Web Development',role:'Full-Stack Developer',description:'A full-stack Laravel 12 app on PHP 8.2 for a local tahu walik brand. Blade templates and Tailwind CSS v4, bundled with Vite 7, drive a mobile-first catalog and direct order intake, backed by SQLite and a lightweight admin panel. I skipped the heavy e-commerce platform on purpose.',metadata:[{label:'Role',value:'Full-Stack Developer'}],technologies:['PHP 8.2','Laravel 12','SQLite','Blade','Tailwind CSS v4','Vite 7'],media:[{type:'video',sources:[{src:'public/videos/tahu-reverse-demo.webm',type:'video/webm'},{src:'public/videos/tahu-reverse-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/tahu-reverse-demo.webp',alt:'Tahu Reverse demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://symphonious-phoenix-9007c1.netlify.app',actionLabel:'Visit the demo'},
- {title:'Uang Kas Management',category:'Android App Development',role:'Android Developer',description:'An offline-first Android app for class and organization dues, written in Kotlin with a declarative Jetpack Compose UI. Released on SourceForge. If Brave Browser blocks the download, please try another browser.',metadata:[{label:'Role',value:'Android Developer'},{label:'Platform',value:'Android'}],technologies:['Kotlin','Jetpack Compose'],media:[{type:'video',sources:[{src:'public/videos/uang-kas-management-demo.webm',type:'video/webm'},{src:'public/videos/uang-kas-management-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/uang-kas-management-demo.webp',alt:'Uang Kas Management demo video',fit:'contain',aspectRatio:'36 / 83',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://little-bread-f352.muhammadadam1170.workers.dev/',actionLabel:'Click to download'},
  {title:'AI Switchboard',category:'AI Engineering / Developer Tooling',role:'Developer',description:'A multi-model AI workflow behind a single CLI entry point. LiteLLM handles LLM routing, automatic model switching and failover based on commands and token limits. A global ai command in Windows PowerShell ties into OpenCode for agent-based coding.',metadata:[{label:'Role',value:'Developer'}],technologies:['LiteLLM','OpenCode','Windows PowerShell','CLI','AI Agents','LLM Routing'],media:[{type:'video',sources:[{src:'public/videos/ai-switchboard-demo.webm',type:'video/webm'},{src:'public/videos/ai-switchboard-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/ai-switchboard-demo.webp',alt:'AI Switchboard demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}]},
+ {title:'Magnus Kotlin',projectId:'magnus-kotlin',category:'Android App Development',role:'Android Developer',description:'An offline-first Android chess app in Kotlin and Jetpack Compose, with no ads or tracking. It bundles a Stockfish UCI opponent (arm64-v8a), full rules via chesslib, and Bullet, Blitz, Rapid and custom clocks on monotonic timing.',readMore:'Synthesized offline audio, haptics and animations. Built with MVVM and verified by 64 unit tests and 21 instrumentation tests on physical Android 16 hardware.',metadata:[{label:'Role',value:'Android Developer'},{label:'Platform',value:'Android'},{label:'Architecture',value:'MVVM'}],technologies:['Kotlin','Jetpack Compose','Stockfish UCI','chesslib','Android NDK arm64-v8a','Monotonic Chess Clocks','Offline Audio & Haptics'],media:[{type:'image',src:'assets/screenshots/home.jpeg',alt:'Magnus Kotlin home screen',caption:'Home',fit:'contain',aspectRatio:'36 / 82'},{type:'image',src:'assets/screenshots/game.jpeg',alt:'Magnus Kotlin chess game with active clock',caption:'Game',fit:'contain',aspectRatio:'36 / 82'},{type:'image',src:'assets/screenshots/setup.jpeg',alt:'Magnus Kotlin game setup and time controls',caption:'Game setup',fit:'contain',aspectRatio:'36 / 82'},{type:'image',src:'assets/screenshots/settings.jpeg',alt:'Magnus Kotlin settings screen',caption:'Settings',fit:'contain',aspectRatio:'36 / 82'}],actions:[{label:'Visit source code',url:'https://github.com/adammaulana1150-sys/magnus-kotlin.git'}],actionLabel:'View on Itch.io',actionUrl:'https://adam-maulana0981.itch.io/magnus-koplin'},
+ {title:'Uang Kas Management',projectId:'uang-kas-management',category:'Android App Development',role:'Android Developer',description:'An offline-first Android app for class and organization dues, written in Kotlin with a declarative Jetpack Compose UI. Released on SourceForge. If Brave Browser blocks the download, please try another browser.',metadata:[{label:'Role',value:'Android Developer'},{label:'Platform',value:'Android'}],technologies:['Kotlin','Jetpack Compose'],media:[{type:'image',src:'assets/screenshots/1.jpeg',alt:'Uang Kas Management class list screen',caption:'Classes',fit:'contain',aspectRatio:'36 / 82'},{type:'image',src:'assets/screenshots/2.jpeg',alt:'Uang Kas Management class summary screen',caption:'Summary',fit:'contain',aspectRatio:'36 / 82'},{type:'image',src:'assets/screenshots/3.jpeg',alt:'Uang Kas Management payment form',caption:'Payment',fit:'contain',aspectRatio:'36 / 82'},{type:'image',src:'assets/screenshots/4.jpeg',alt:'Uang Kas Management member contributions screen',caption:'Members',fit:'contain',aspectRatio:'36 / 82'}],actions:[{label:'Visit source code',url:'https://github.com/adammaulana1150-sys/uang-kas-management.git'}],url:'https://little-bread-f352.muhammadadam1170.workers.dev/',actionLabel:'Click to download'},
  {title:'Money Tracker',category:'Android App Development',role:'Full-Stack Developer',description:'A native Android app built in Kotlin for recording money and organizing personal finances. Released on Uptodown.',metadata:[{label:'Role',value:'Full-Stack Developer'},{label:'Platform',value:'Android'}],technologies:['Kotlin']},
  {title:'Password Saver',category:'Android App Development',role:'Full-Stack Developer',description:'A native Android app built in Kotlin for saving and organizing passwords. Released on Uptodown.',metadata:[{label:'Role',value:'Full-Stack Developer'},{label:'Platform',value:'Android'}],technologies:['Kotlin']},
  {title:'Masquerade',category:'Game Development',event:'Global Game Jam 2025 — Ciomas',role:'Game Developer',description:'A Godot Engine game built under game jam time constraints at Global Game Jam 2025 in Ciomas, with collaborative development from concept to playable build.',metadata:[{label:'Event',value:'Global Game Jam 2025 — Ciomas'},{label:'Role',value:'Game Developer'}],technologies:['Godot Engine','Python'],media:[{type:'video',sources:[{src:'public/videos/masquerade-demo.webm',type:'video/webm'},{src:'public/videos/masquerade-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/masquerade-demo.webp',alt:'Masquerade demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://panduputran.itch.io/masquerade',actionLabel:'View on itch.io'},
  {title:'Jejak Api',category:'Game Development',event:'Gimersia 2026 — Online',role:'Game Developer',description:'A Gimersia 2026 entry built in GDevelop, with gameplay logic implemented through event-based scripting, and published on itch.io.',metadata:[{label:'Event',value:'Gimersia 2026 — Online'},{label:'Role',value:'Game Developer'}],technologies:['GDevelop','Event-Based Scripting'],media:[{type:'video',sources:[{src:'video-showcase/assets/jejak-api-demo.webm',type:'video/webm'},{src:'video-showcase/assets/jejak-api-demo.mp4',type:'video/mp4'}],poster:'assets/projects/jejak-api-placeholder.svg',alt:'Jejak Api demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://humangokil-studio.itch.io/jejak-api',actionLabel:'View on itch.io'},
- {title:'Obsidian Requiem',category:'Independent Game Development',year:'2025',role:'Solo Game Developer',description:'An independent 2025 project for experimenting with game mechanics and their implementation across the full development cycle.',metadata:[{label:'Year',value:'2025'},{label:'Role',value:'Solo Game Developer'}],technologies:['Game Development'],media:[{type:'video',sources:[{src:'public/videos/obsidian-requiem-demo.webm',type:'video/webm'},{src:'public/videos/obsidian-requiem-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/obsidian-requiem-demo.webp',alt:'Obsidian Requiem demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://teambravexpplg1.itch.io/obsidian-requiem',actionLabel:'View on itch.io'}
+ {title:'Obsidian Requiem',category:'Independent Game Development',year:'2025',role:'Solo Game Developer',description:'An independent 2025 project for experimenting with game mechanics and their implementation across the full development cycle.',metadata:[{label:'Year',value:'2025'},{label:'Role',value:'Solo Game Developer'}],technologies:['Game Development'],media:[{type:'video',sources:[{src:'public/videos/obsidian-requiem-demo.webm',type:'video/webm'},{src:'public/videos/obsidian-requiem-demo.mp4',type:'video/mp4'}],poster:'public/videos/posters/obsidian-requiem-demo.webp',alt:'Obsidian Requiem demo video',fit:'contain',aspectRatio:'16 / 9',controls:true,loop:true,muted:true,autoplay:true,preload:'metadata'}],url:'https://adam-maulana0981.itch.io/obsidian-requiem',actionLabel:'View on itch.io'}
 ];
 var projectIndex=0,dragging=false;
 var projectMedia=document.getElementById('projectMedia');
@@ -553,7 +590,7 @@ function renderProject(index){
  projectControls.appendChild(projectArrows);
  renderUniversalCard(Object.assign({layout:'split',className:'project-viewer'},p),projectViewer);
  var mediaFrame=projectViewer.querySelector('.universal-card__media-frame');
- (mediaFrame||projectViewer).appendChild(projectArrows);
+ (projectViewer.querySelector('.has-multiple-media')||mediaFrame||projectViewer).appendChild(projectArrows);
  var activeVideo=projectViewer.querySelector('video');
  projectViewer.querySelectorAll('video').forEach(function(video){video.pause()});
  if(activeVideo){

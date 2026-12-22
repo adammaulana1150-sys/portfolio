@@ -24,18 +24,6 @@ This repository contains the portfolio website and its presentation assets. It i
 | **Obsidian Requiem** | Independent 2025 game-development project. | [itch.io](https://teambravexpplg1.itch.io/obsidian-requiem) |
 
 Project details and descriptions reflect the portfolio entries; each project has its own scope and source.
-
-## Magnus Kotlin screenshots
-
-The portfolio shows four app screenshots together in the Magnus Kotlin project card.
-
-<p align="center">
-  <img src="assets/screenshots/home.jpeg" width="145" alt="Magnus Kotlin home screen">
-  <img src="assets/screenshots/game.jpeg" width="145" alt="Magnus Kotlin chess game">
-  <img src="assets/screenshots/setup.jpeg" width="145" alt="Magnus Kotlin game setup">
-  <img src="assets/screenshots/settings.jpeg" width="145" alt="Magnus Kotlin settings">
-</p>
-
 ## About this website
 
 - The main page is [`index.html`](index.html), implemented with HTML, CSS, and vanilla JavaScript.
@@ -57,5 +45,3 @@ Open <http://localhost:8000/>. No install or build command is required. There is
 ## Credits and license
 
 Created by **Adam Maulana Hakim**. The portfolio loads Instrument Serif and Hanken Grotesk from Google Fonts and Devicon from jsDelivr. Their respective owners retain rights to those assets and projects.
-
-No `LICENSE` file is currently present, so this repository does not specify open-source reuse terms. Please contact the author before reusing the site or its media.

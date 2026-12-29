@@ -15,7 +15,7 @@ This repository contains the portfolio website and its presentation assets. It i
 | --- | --- | --- |
 | **Tahu Reverse** | Mobile-first Laravel catalog and direct ordering for a tahu walik business. | [Live demo](https://symphonious-phoenix-9007c1.netlify.app) |
 | **Magnus Kotlin** | Offline-first Android chess app built with Kotlin and Jetpack Compose. | [Source repository](https://github.com/adammaulana1150-sys/magnus-kotlin) |
-| **Uang Kas Management** | Offline-first Kotlin app for class and organization dues. | [Download](https://little-bread-f352.muhammadadam1170.workers.dev/) · [Source repository](https://github.com/adammaulana1150-sys/uang-kas-management) |
+| **Uang Kas Management** | Offline-first Kotlin app for class and organization dues. | [Download](https://sourceforge.net/projects/uang-kas-management/) · [Source repository](https://github.com/adammaulana1150-sys/uang-kas-management) |
 | **AI Switchboard** | Multi-model AI workflow with LiteLLM, OpenCode, and a PowerShell command entry point. | [Demo video](public/videos/ai-switchboard-demo.mp4) |
 | **PassVault** | Offline Android password vault with SQLCipher encryption, Android Keystore key protection, optional PIN recovery, and encrypted manual backups. | [Source code](https://github.com/adammaulana1150-sys/Password-Saver) · [SourceForge](https://sourceforge.net/projects/pass-vault/) |
 | **Masquerade** | Godot game developed for Global Game Jam 2025 in Ciomas. | [itch.io](https://panduputran.itch.io/masquerade) |

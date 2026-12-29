@@ -17,8 +17,7 @@ This repository contains the portfolio website and its presentation assets. It i
 | **Magnus Kotlin** | Offline-first Android chess app built with Kotlin and Jetpack Compose. | [Source repository](https://github.com/adammaulana1150-sys/magnus-kotlin) |
 | **Uang Kas Management** | Offline-first Kotlin app for class and organization dues. | [Download](https://little-bread-f352.muhammadadam1170.workers.dev/) · [Source repository](https://github.com/adammaulana1150-sys/uang-kas-management) |
 | **AI Switchboard** | Multi-model AI workflow with LiteLLM, OpenCode, and a PowerShell command entry point. | [Demo video](public/videos/ai-switchboard-demo.mp4) |
-| **Money Tracker** | Native Kotlin app for recording money and organizing personal finances. | — |
-| **Password Saver** | Native Kotlin app for saving and organizing passwords. | — |
+| **PassVault** | Offline Android password vault with SQLCipher encryption, Android Keystore key protection, optional PIN recovery, and encrypted manual backups. | [Source code](https://github.com/adammaulana1150-sys/Password-Saver) · [SourceForge](https://sourceforge.net/projects/pass-vault/) |
 | **Masquerade** | Godot game developed for Global Game Jam 2025 in Ciomas. | [itch.io](https://panduputran.itch.io/masquerade) |
 | **Jejak Api** | GDevelop game-jam entry using event-based scripting. | [itch.io](https://humangokil-studio.itch.io/jejak-api) |
 | **Obsidian Requiem** | Independent 2025 game-development project. | [itch.io](https://teambravexpplg1.itch.io/obsidian-requiem) |
